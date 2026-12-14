@@ -1,0 +1,17 @@
+/* styles.css — full-window stage for the 1280×800 canvas, canyon backdrop. */
+html, body { margin: 0; height: 100%; overflow: hidden; background: #2a1a10; }
+body {
+  display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 50% 0%, #8a4f26 0%, #4a2c16 55%, #241408 100%);
+  font-family: system-ui, sans-serif;
+}
+#game {
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw / 1.6));
+  display: block;
+  box-shadow: 0 18px 60px rgba(0,0,0,.55);
+  border-radius: 6px;
+  cursor: pointer;
+  touch-action: none;
+}
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
